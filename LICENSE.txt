@@ -1,0 +1,4 @@
+Offline Functionality
+Copyright ©2026 Warren Woodhouse
+
+Permission is granted to use, copy, modify, distribute these files in personal plus commercial projects, provided copyright notice remains included. Software provided as-is, without warranty.

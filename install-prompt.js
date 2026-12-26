@@ -1,0 +1,2 @@
+/* Optional install button. Add <button id="install-app" hidden>Install app</button> */
+(function(){let deferred=null;const button=document.getElementById('install-app');window.addEventListener('beforeinstallprompt',event=>{event.preventDefault();deferred=event;if(button)button.hidden=false});if(button)button.addEventListener('click',async()=>{if(!deferred)return;deferred.prompt();await deferred.userChoice;deferred=null;button.hidden=true});window.addEventListener('appinstalled',()=>{deferred=null;if(button)button.hidden=true})})();
